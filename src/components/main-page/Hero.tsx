@@ -6,28 +6,6 @@ import { motion } from 'framer-motion'
 import { useLocale, useTranslations } from 'next-intl'
 
 import { cn } from '@/utils'
-import {
-  IconBrandFigma,
-  IconBrandFirebase,
-  IconBrandNodejs,
-  IconBrandFlutter,
-} from '@tabler/icons-react'
-import {
-  SiPython,
-  SiNumpy,
-  SiPandas,
-  SiScikitlearn,
-  SiTensorflow,
-  SiPytorch,
-  SiOpencv,
-  SiDart,
-  SiFirebase,
-  SiMysql,
-  SiGit,
-  SiGithub,
-  SiJupyter,
-  SiPostman
-} from "react-icons/si";
 
 import SmallWrap from '../layout/containers/SmallWrap'
 import { BlurFade } from '../ui/BlurFade'
@@ -221,7 +199,7 @@ export default function Hero() {
                 {tc('')}
               </span> */}
               <div className="mt-1 flex flex-row items-center justify-center gap-3">
-{/*                 
+                {/*                 
                 <IconBrandFlutter className="h-7 w-7 text-[#71717a]" stroke={1} />
                 <SiPython className="h-7 w-7 text-[#71717a]" />
                 <IconBrandFirebase className="h-7 w-7 text-[#71717a]" stroke={1} />

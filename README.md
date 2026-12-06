@@ -1,4 +1,4 @@
-# Md Raisul Islam | Personal Portfolio   
+# Md Raisul Islam | Personal Portfolio
 
 A modern, responsive, and interactive personal portfolio website built to showcase my projects, technical skills, experience, and journey as a developer.
 
@@ -9,6 +9,7 @@ Hi, I'm **Md Raisul Islam**, a Flutter Developer and Python & Machine Learning e
 I enjoy building modern applications, exploring new technologies, and solving real-world problems through programming.
 
 My current interests include:
+
 - Mobile App Development
 - Machine Learning & Artificial Intelligence
 
@@ -25,23 +26,25 @@ My current interests include:
 
 ## Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Next.js 15 | Frontend Framework |
-| React 19 | UI Development |
-| TypeScript | Type Safety |
-| Tailwind CSS | Styling |
-| Framer Motion | Animations |
-| Next Intl | Internationalization |
-| MDX | Content Management |
-| Vercel Analytics | Website Analytics |
+| Technology       | Purpose              |
+| ---------------- | -------------------- |
+| Next.js 15       | Frontend Framework   |
+| React 19         | UI Development       |
+| TypeScript       | Type Safety          |
+| Tailwind CSS     | Styling              |
+| Framer Motion    | Animations           |
+| Next Intl        | Internationalization |
+| MDX              | Content Management   |
+| Vercel Analytics | Website Analytics    |
 
 ## Featured Projects
 
 ### 2. FlareNexus
+
 An AI-powered microgravity fire safety insights platform developed for NASA Space Apps Challenge 2026.
 
 ### 3. Portfolio 2.0
+
 My personal portfolio website showcasing my development journey, projects, and technical skills.
 
 ## Technical Skills
@@ -91,10 +94,8 @@ npm run build
 - **GitHub:** [raisul-labs](https://github.com/raisul-labs)
 - **LinkedIn:** [Md Raisul Islam](https://www.linkedin.com/in/raisulislam101)
 
-
 ## License
 
 This project is created for personal portfolio and showcasing purposes.
 
 ---
-

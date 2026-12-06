@@ -189,7 +189,6 @@ function Work() {
                     </span>
                     <span className="font-mono text-xs text-[#B8B8B8]">
                       {activeProject.year}
-
                     </span>
                   </div>
                 </div>

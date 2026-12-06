@@ -1,7 +1,7 @@
 'use client'
 
 import profilePicture from '@/assets/images/profile.png'
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, TWITTER_URL, POSITION } from '@/utils/consts'
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, POSITION, TWITTER_URL } from '@/utils/consts'
 import {
   IconArrowUpRight,
   IconBrandGithub,
@@ -154,12 +154,8 @@ const About: React.FC = () => {
               />
               <div className="absolute -right-1.5 bottom-0 aspect-square h-4 w-4 rounded-full bg-[#16bf5e]"></div>
             </div>
-            <h2 className="text-2xl font-semibold text-black">
-              {t('name')}{' '}
-            </h2>
-            <p className="text-md mb-2 font-mono text-gray-600 sm:mb-6">
-              {POSITION}
-            </p>
+            <h2 className="text-2xl font-semibold text-black">{t('name')} </h2>
+            <p className="text-md mb-2 font-mono text-gray-600 sm:mb-6">{POSITION}</p>
 
             <div className="sm:mb-4">
               <button

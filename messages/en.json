@@ -14,15 +14,15 @@
     "launching": "Launching soon"
   },
   "hero": {
-  "availableFor": "Available for",
-  "mainHeading": "AI/ML Engineer & Software Developer. Building Intelligent Solutions.",
-  "subheading": "I build <span>AI-powered applications</span> and <span>modern software solutions</span> that help businesses innovate and grow.",
-  "sublist1": "Developing AI, Machine Learning, and automation solutions tailored to real-world problems.",
-  "sublist2": "Creating modern, scalable web and mobile applications with intuitive user experiences.",
-  "sublist3": "Building reliable, future-ready software using Python, Flutter, React, and modern development practices.",
-  "ctaPrimary": "Get Started",
-  "ctaSecondary": "View Projects"
-},
+    "availableFor": "Available for",
+    "mainHeading": "AI/ML Engineer & Software Developer. Building Intelligent Solutions.",
+    "subheading": "I build <span>AI-powered applications</span> and <span>modern software solutions</span> that help businesses innovate and grow.",
+    "sublist1": "Developing AI, Machine Learning, and automation solutions tailored to real-world problems.",
+    "sublist2": "Creating modern, scalable web and mobile applications with intuitive user experiences.",
+    "sublist3": "Building reliable, future-ready software using Python, Flutter, React, and modern development practices.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "View Projects"
+  },
   "heroCards": {
     "whoIWorkWith": {
       "title": "Who I Work With",
@@ -34,19 +34,19 @@
       ]
     },
     "whatIDo": {
-    "title": "What I Do",
-    "items": [
-    "AI & Machine Learning",
-    "Generative AI Applications",
-    "AI Agents & Automation",
-    "Flutter Mobile Apps",
-    "Cross-Platform Development",
-    "Python Backend Development",
-    "REST API Integration",
-    "Custom AI Solutions",
-    "App Performance Optimization"
-   ]
-   },     
+      "title": "What I Do",
+      "items": [
+        "AI & Machine Learning",
+        "Generative AI Applications",
+        "AI Agents & Automation",
+        "Flutter Mobile Apps",
+        "Cross-Platform Development",
+        "Python Backend Development",
+        "REST API Integration",
+        "Custom AI Solutions",
+        "App Performance Optimization"
+      ]
+    },
     "techStackTitle": "Tech Stack I Work With",
     "viewAll": "View all"
   },
@@ -195,17 +195,17 @@
       "websites": "Database",
       "other": "Tools"
     },
-"serviceItems": {
-  "pythonDevelopment": "Python Development",
-  "flutterDevelopment": "Flutter App Development",
-  "firebaseIntegration": "Firebase Integration",
-  "restApiDevelopment": "REST API Development",
-  "machineLearning": "Machine Learning Projects",
-  "dataAnalysis": "Data Analysis",
-  "automationScripts": "Python Automation Scripts",
-  "databaseDesign": "Database Design",
-  "aiModelIntegration": "AI Model Integration"
-},
+    "serviceItems": {
+      "pythonDevelopment": "Python Development",
+      "flutterDevelopment": "Flutter App Development",
+      "firebaseIntegration": "Firebase Integration",
+      "restApiDevelopment": "REST API Development",
+      "machineLearning": "Machine Learning Projects",
+      "dataAnalysis": "Data Analysis",
+      "automationScripts": "Python Automation Scripts",
+      "databaseDesign": "Database Design",
+      "aiModelIntegration": "AI Model Integration"
+    },
     "techLabels": {
       "flutter": "Flutter",
       "python": "Python",
@@ -238,7 +238,6 @@
       "tensorflow": "TensorFlow",
       "pytorch": "PyTorch",
       "opencv": "OpenCV"
-      
     }
   },
   "about": {
@@ -253,13 +252,13 @@
       "github": "GitHub",
       "linkedin": "LinkedIn"
     },
-   "paragraphs": [
-  "For me, successful development means creating intelligent software that solves real-world problems and delivers meaningful results. I combine <technicalExpertise>strong Python programming skills</technicalExpertise> with growing expertise in <technicalExpertise>Artificial Intelligence & Machine Learning</technicalExpertise> and <technicalExpertise>Flutter</technicalExpertise> to build practical and innovative solutions.",
+    "paragraphs": [
+      "For me, successful development means creating intelligent software that solves real-world problems and delivers meaningful results. I combine <technicalExpertise>strong Python programming skills</technicalExpertise> with growing expertise in <technicalExpertise>Artificial Intelligence & Machine Learning</technicalExpertise> and <technicalExpertise>Flutter</technicalExpertise> to build practical and innovative solutions.",
 
-  "This approach enables me to develop applications that are not only <powerfulAndEfficient>efficient, reliable, and user-focused</powerfulAndEfficient> but also capable of solving real business challenges. I prioritize <scalableArchitecture>clean architecture and maintainable code</scalableArchitecture> because they ensure <scalableArchitecture>scalability</scalableArchitecture>, <scalableArchitecture>performance</scalableArchitecture>, and <scalableArchitecture>long-term</scalableArchitecture> project success.",
+      "This approach enables me to develop applications that are not only <powerfulAndEfficient>efficient, reliable, and user-focused</powerfulAndEfficient> but also capable of solving real business challenges. I prioritize <scalableArchitecture>clean architecture and maintainable code</scalableArchitecture> because they ensure <scalableArchitecture>scalability</scalableArchitecture>, <scalableArchitecture>performance</scalableArchitecture>, and <scalableArchitecture>long-term</scalableArchitecture> project success.",
 
-  "Ultimately, my goal is to build solutions that are <robustMaintainable>robust, scalable, and future-ready</robustMaintainable>, combining modern software development with AI technologies to deliver <realWorldValue>real-world value</realWorldValue> for businesses and users."
-]
+      "Ultimately, my goal is to build solutions that are <robustMaintainable>robust, scalable, and future-ready</robustMaintainable>, combining modern software development with AI technologies to deliver <realWorldValue>real-world value</realWorldValue> for businesses and users."
+    ]
   },
   "testimonials": {
     "headingPart1": "What clients say",
@@ -304,23 +303,23 @@
       "sendEmail": "Send me an email.",
       "description": "Whether you have a question, need a quote, or want to discuss your ideas, feel free to reach out."
     },
-   "items": {
-  "faq1": {
-    "question": "How long does a typical project take to complete?",
-    "answer": "Project timelines depend on the complexity, features, and requirements. Simple Python scripts or automation tools may take a few days, while Flutter applications, AI/ML projects, or complete software solutions typically take several weeks to a few months. After discussing your project, I'll provide a clear timeline and development plan."
-  },
-  "faq2": {
-    "question": "What technologies do you work with?",
-    "answer": "I primarily work with <figmaAdobe>Python, Flutter, Firebase, and AI/ML technologies</figmaAdobe>. I also build REST APIs, automation tools, and data-driven applications. My goal is to create <codeAccuratelyReflects>efficient, scalable, and user-friendly solutions</codeAccuratelyReflects> that solve real-world problems."
-  },
-  "faq3": {
-    "question": "What makes your development process unique?",
-    "answer": "My development process focuses on <communicationCollaborationQuality>clear communication, continuous learning, and writing high-quality code</communicationCollaborationQuality>. I prioritize clean architecture, maintainable code, and practical solutions. Whether it's a Flutter app, Python automation, or an AI-powered application, I aim to deliver <robustScalableProduct>reliable, scalable, and future-ready software</robustScalableProduct>."
-  },
-  "faq4": {
-    "question": "Do you provide support after project completion?",
-    "answer": "Yes. I offer <supportMaintenancePackages>ongoing support, maintenance, and feature improvements</supportMaintenancePackages> after project delivery. This includes bug fixes, performance optimization, updates, and technical assistance to ensure your application continues to run smoothly. I can also create a <tailoredPlan>custom support plan based on your project's requirements</tailoredPlan>."
-  }
-}
+    "items": {
+      "faq1": {
+        "question": "How long does a typical project take to complete?",
+        "answer": "Project timelines depend on the complexity, features, and requirements. Simple Python scripts or automation tools may take a few days, while Flutter applications, AI/ML projects, or complete software solutions typically take several weeks to a few months. After discussing your project, I'll provide a clear timeline and development plan."
+      },
+      "faq2": {
+        "question": "What technologies do you work with?",
+        "answer": "I primarily work with <figmaAdobe>Python, Flutter, Firebase, and AI/ML technologies</figmaAdobe>. I also build REST APIs, automation tools, and data-driven applications. My goal is to create <codeAccuratelyReflects>efficient, scalable, and user-friendly solutions</codeAccuratelyReflects> that solve real-world problems."
+      },
+      "faq3": {
+        "question": "What makes your development process unique?",
+        "answer": "My development process focuses on <communicationCollaborationQuality>clear communication, continuous learning, and writing high-quality code</communicationCollaborationQuality>. I prioritize clean architecture, maintainable code, and practical solutions. Whether it's a Flutter app, Python automation, or an AI-powered application, I aim to deliver <robustScalableProduct>reliable, scalable, and future-ready software</robustScalableProduct>."
+      },
+      "faq4": {
+        "question": "Do you provide support after project completion?",
+        "answer": "Yes. I offer <supportMaintenancePackages>ongoing support, maintenance, and feature improvements</supportMaintenancePackages> after project delivery. This includes bug fixes, performance optimization, updates, and technical assistance to ensure your application continues to run smoothly. I can also create a <tailoredPlan>custom support plan based on your project's requirements</tailoredPlan>."
+      }
+    }
   }
 }
