@@ -22,9 +22,9 @@ const geistmono = localFont({
 })
 
 export const metadata: Metadata = {
-  title: 'Web & Frontend Developer | Krzysztof Zaleski',
+  title: 'MD Raisul Islam | AI/ML Engineer',
   description:
-    'Web & Frontend developer. Specialising in development of web applications, MVPs and websites. JavaScript, React.js, Next.js.'
+    'Personal portfolio of MD Raisul Islam — AI/ML Learner, Flutter Developer and Computer Science Student.'
 }
 
 export default async function RootLayout({
